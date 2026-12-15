@@ -1,108 +1,67 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=180&color=0:080B16,50:101D38,100:163B65&text=ANUSHKA%20RATHORE&fontColor=E6EDF3&fontSize=42&fontAlignY=48&animation=fadeIn&stroke=58A6FF&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=180\&color=0:080B16,50:101D38,100:163B65\&text=ANUSHKA%20RATHORE\&fontColor=E6EDF3\&fontSize=42\&fontAlignY=48\&animation=fadeIn\&stroke=58A6FF\&strokeWidth=1)" width="100%"/>
+<h1 align="center">Hi 👋, I'm Anushka Rathore</h1>
+<h3 align="center">CSE Student | Software Developer | Tech Enthusiast</h3>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Developer;CSE+Student+%40+SGSITS+Indore;Exploring+Technology+%26+Building+Ideas](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=15\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=600\&lines=Software+Developer;CSE+Student+%40+SGSITS+Indore;Exploring+Technology+%26+Building+Ideas)" />
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
+  </a>
+  <a href="YOUR_LEETCODE_URL">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode" />
+  </a>
+</p>
 
-\</div>
+## 👩‍💻 About Me
 
-\<br/>
+- 🎓 Pursuing B.Tech at SGSITS Indore.
+- 💻 Interested in Software Development and Full Stack Engineering.
+- 🧠 Exploring AI, ML and emerging technologies.
+- 🚀 Building practical projects and solving coding challenges.
+- 🎯 Actively looking for software development opportunities.
 
-\<table>
-\<tr>
-\<td width="45%" valign="middle">
+## ⚡ Quick Facts
 
-\<div align="center">
+- 🔹 Software Development Intern experience.
+- 🔹 Experience with React, Node.js and backend development.
+- 🔹 Worked on Brain-Computer Interface applications.
+- 🔹 Built an interactive EV simulation platform.
+- 🔹 Interested in building impactful real-world solutions.
 
-```text
-       .----.
-      / .--. \
-     / /    \ \
-     | |    | |
-     | |    | |
-    /| |    | |\
-   (_| |____| |_)
-     \  ____  /
-      '------'
-```
+## 🛠️ Technologies & Tools
 
-### `ANUSHKA@GITHUB`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,html,css,react,nextjs,nodejs,express,mongodb,mysql,postgres,git,github,postman" />
+</p>
 
-`----------------------`
+## 📊 GitHub Analytics
 
-**BUILDING THE FUTURE**
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ranushka20&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
 
-*Curiosity driven. Code focused.*
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ranushka20&theme=tokyonight&hide_border=true" />
+</p>
 
-\</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranushka20&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\</td> \<td width="55%" valign="top">
+## 🏆 Featured Projects
 
-### `01 / WHOAMI`
+- [Trace](https://github.com/ranushka20/Trace)
+- [BLDC EV Simulator](https://github.com/ranushka20/BLDC-EV)
+- [BCI Smart Wheelchair](https://github.com/ranushka20/BCI-Smart-Wheelchair-Control)
+- [Antarctica Digital Twin](https://github.com/ranushka20/3D-Model)
 
-```bash
-anushka@github:~$ whoami
-```
+## 💻 LeetCode
 
-```yaml
-Name       : Anushka Rathore
-Role       : CSE Student
-Education  : B.Tech
-Institute  : SGSITS Indore
-Year       : Third Year
+<p align="center">
+  <img src="YOUR_LEETCODE_STATS_CARD_URL" />
+</p>
 
-Focus      : Software Development
-Interests  : AI / ML, Full Stack
-Goal       : Software Engineer
-```
+---
 
-### `02 / CURRENTLY`
-
-```bash
-anushka@github:~$ current-focus
-```
-
-```text
-> Learning new technologies
-> Exploring AI & ML
-> Building better software
-> Improving problem solving
-```
-
-\</td> \</tr> \</table>
-
-\<br/>
-
-### `03 / TECH ARSENAL`
-
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=cpp,c,python,java,js,ts,html,css&theme=dark](https://skillicons.dev/icons?i=cpp,c,python,java,js,ts,html,css\&theme=dark)" />
-\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,mongodb,mysql,postgres&theme=dark](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,mongodb,mysql,postgres\&theme=dark)" />
-\</p>
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,aws,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,aws,docker\&theme=dark)" />
-\</p>
-
-\<br/>
-
-\<div align="center">
-
-### `04 / CONNECT`
-
-\<a href="[https://github.com/ranushka20](https://github.com/ranushka20)"> \<img src="[https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge\&logo=github\&logoColor=58A6FF)"/> \</a>
-
-\<br/>\<br/>
-
-```bash
-while(alive) {
-    learn();
-    build();
-    evolve();
-}
-```
-
-\<img src="[https://komarev.com/ghpvc/?username=ranushka20&style=flat-square&color=1F6FEB&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=ranushka20\&style=flat-square\&color=1F6FEB\&label=PROFILE+VISITORS)"/>
-
-\</div>
+<p align="center">
+  <i>"Building, learning and improving every day."</i>
+</p>
